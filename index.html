@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>MonsterLabKe</title>
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#000;
+  --surface:#0b0b0b;
+  --text:#fff;
+  --muted:#cfcfcf;
+  --accent:#4fc3ff;
+  --glass: rgba(255,255,255,0.04);
+  --radius:12px;
+  --container:1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  background: linear-gradient(180deg,var(--bg), #070707);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+.container{max-width:var(--container);margin:0 auto;padding:24px;}
+header{
+  padding:18px 0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{
+  width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#9be8ff);
+  display:flex;align-items:center;justify-content:center;color:#000;font-weight:800;font-size:18px;
+  box-shadow:0 4px 18px rgba(79,195,255,0.08), inset 0 -3px 6px rgba(0,0,0,0.25);
+}
+nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-weight:600}
+nav a:hover{color:var(--text)}
+.cta{
+  background: linear-gradient(90deg,var(--accent),#82d8ff);
+  color:#001;
+  padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none;margin-left:14px;
+  box-shadow:0 6px 24px rgba(79,195,255,0.08);
+}
+
+/* Hero */
+.hero{
+  padding:64px 0 48px;
+  display:grid;
+  grid-template-columns:1fr 460px;
+  gap:34px;
+  align-items:center;
+}
+.hero .eyebrow{color:var(--muted);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:12px}
+.hero h1{font-size:44px;margin:12px 0;color:var(--text);line-height:1.05}
+.lead{color:var(--muted);font-size:18px;margin-bottom:18px;max-width:620px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{background:var(--accent);color:#001;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn-ghost{border:1px solid rgba(255,255,255,0.08);padding:10px 16px;border-radius:10px;color:var(--text);text-decoration:none}
+
+/* Stats & features */
+.features{display:flex;gap:18px;margin-top:30px}
+.feature{background:var(--glass);padding:18px;border-radius:10px;flex:1}
+.stat{font-size:28px;font-weight:800;color:var(--text)}
+.stat-sub{color:var(--muted);font-weight:600;margin-top:6px}
+
+/* Video card */
+.video-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:14px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+.video-wrap{position:relative;padding-top:56.25%;overflow:hidden;border-radius:8px;background:#000}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+
+/* Community section */
+.community{margin-top:48px;padding:36px;border-radius:12px;display:flex;gap:18px;background:linear-gradient(180deg,rgba(79,195,255,0.03),transparent)}
+.community .left{flex:1}
+.community .right{width:260px}
+
+/* Footer */
+footer{padding:28px 0;color:var(--muted);border-top:1px solid rgba(255,255,255,0.03);margin-top:48px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:20px;padding:36px 0}
+  nav a{display:none}
+  .hero h1{font-size:32px}
+  .community{flex-direction:column}
+}
+
+/* small visuals */
+.kicker{display:inline-block;background:rgba(79,195,255,0.12);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:700;font-size:12px}
+
+/* Hero background */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 750px;
+    background-image: url('ChatGPT Image Nov 9, 2025, 10_21_59 PM.png');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.25;
+    z-index: -1;
+    mask-image: linear-gradient(to bottom, #000 60%, transparent);
+}
+</style>
+</head>
+<body>
+<header class="container">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">M</div>
+    <div>
+      <div style="font-weight:800">MonsterLabKe</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:2px">Winning cult</div>
+    </div>
+  </div>
+  <nav aria-label="Main navigation">
+    <a href="https://x.com/tweezybanks" target="_blank">X (Twitter)</a>
+    <a class="cta" href="https://youtube.com/@MonsterlabKE" target="_blank">Join on YouTube</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero" id="home" aria-labelledby="hero-heading">
+    <div>
+        <div class="eyebrow">Welcome to MonsterLabKe</div>
+        <h1 id="hero-heading">Where monsters are made through the art of trading</h1>
+        <p class="lead">Join our elite community of disciplined traders. Learn battle-tested strategies through live executions, market analysis, and structured education,all for free.</p>
+
+        <div class="hero-actions" role="group" aria-label="Primary actions">
+            <a class="btn-primary" href="https://youtube.com/@MonsterlabKE" target="_blank">Join the Warriors on YouTube</a>
+            <a class="btn-ghost" href="https://x.com/tweezybanks" target="_blank">Follow on X</a>
+        </div>
+    </div>
+  </section>
+</main>
+
+<footer class="container">
+    <div>© MonsterLab — Built by traders</div>
+</footer>
+
+</body>
+</html>
